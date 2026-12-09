@@ -16,13 +16,13 @@ Sem exportar, sem print, sem prompt complicado.
 
 <br>
 
-<a href="https://github.com/inovacao-totalcad/movebo.render.ai-download/releases/latest/download/moveborender.rbz">
+<a href="https://github.com/inovacao-totalcad/Totalcad_HUB-movebo.render.ai-Plugin-download/releases/latest/download/moveborender.rbz">
   <img src="https://img.shields.io/badge/Baixar%20plugin-.rbz-ED4D1C?style=for-the-badge&labelColor=0C1B33" alt="Baixar plugin .rbz" height="44">
 </a>
 
 <br><br>
 
-<img src="https://img.shields.io/github/v/release/inovacao-totalcad/movebo.render.ai-download?style=flat-square&label=vers%C3%A3o&color=0C1B33" alt="Versão">
+<img src="https://img.shields.io/github/v/release/inovacao-totalcad/Totalcad_HUB-movebo.render.ai-Plugin-download?style=flat-square&label=vers%C3%A3o&color=0C1B33" alt="Versão">
 <img src="https://img.shields.io/badge/SketchUp-Windows%20%7C%20macOS-315AE5?style=flat-square" alt="SketchUp Windows e macOS">
 <img src="https://img.shields.io/badge/feito%20por-TotalCAD-17181A?style=flat-square" alt="Feito por TotalCAD">
 <a href="LICENSE.md"><img src="https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-17181A?style=flat-square" alt="Licença proprietária"></a>
@@ -88,7 +88,7 @@ Sem exportar, sem print, sem prompt complicado.
 
 ## Atualizações
 
-Toda versão nova sai em **[Releases](https://github.com/inovacao-totalcad/movebo.render.ai-download/releases)**.
+Toda versão nova sai em **[Releases](https://github.com/inovacao-totalcad/Totalcad_HUB-movebo.render.ai-Plugin-download/releases)**.
 O botão de download sempre aponta para a versão mais recente: para atualizar, baixe de novo e
 instale por cima pelo Gerenciador de extensões.
 
